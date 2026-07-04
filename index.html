@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>森川養蜂場 | 八女の里山で育てた純粋はちみつ</title>
+<meta name="description" content="福岡県八女市の里山で育てた非加熱・無添加の純粋はちみつ。れんげ・みかん・百花の3つの味わいをお届けします。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     ヘッダー(上部固定バー)
+     ・店名やロゴを変更したいときはここを編集してください
+============================================================ -->
+<header class="site-header">
+  <p class="site-header__logo"><span>森川</span>養蜂場</p>
+  <a class="btn btn-small btn-line" href="https://lin.ee/xpfALeN" target="_blank" rel="noopener">
+    公式LINEに登録
+  </a>
+</header>
+
+<main>
+
+  <!-- ============================================================
+       1. ファーストビュー(ヒーロー)
+       ・キャッチコピーはここを編集
+  ============================================================ -->
+  <section class="hero" aria-label="ファーストビュー">
+    <!-- 3枚の写真がゆっくりフェードイン・フェードアウトしながら切り替わるスライドショー -->
+    <svg class="stamp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="top:4px;right:16px;width:30px;height:30px;"><circle cx="12" cy="12" r="2.2"/><ellipse cx="12" cy="6.5" rx="2.3" ry="3.2"/><ellipse cx="12" cy="17.5" rx="2.3" ry="3.2"/><ellipse cx="6.5" cy="12" rx="3.2" ry="2.3"/><ellipse cx="17.5" cy="12" rx="3.2" ry="2.3"/></svg><svg class="stamp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="top:4px;left:16px;width:24px;height:24px;"><path d="M12 3c3 4.5 6 8 6 11.5A6 6 0 0 1 6 14.5C6 11 9 7.5 12 3z"/></svg><div class="hero__slideshow-wrap container">
+    <div class="hero__slideshow">
+      <img
+        class="hero__slide"
+        src="images/hero-apiary.jpg"
+        width="1600" height="900"
+        alt="福岡県八女市の里山にならぶ木製の巣箱と、朝霧に包まれた野花畑"
+        fetchpriority="high"
+      >
+      <img
+        class="hero__slide"
+        src="images/honey-drip.jpg"
+        width="1600" height="900"
+        loading="lazy"
+        alt="巣枠から金色のはちみつが滴り落ちる採蜜の様子"
+      >
+      <img
+        class="hero__slide"
+        src="images/bee-field.jpg"
+        width="1600" height="900"
+        loading="lazy"
+        alt="夕暮れの光の中、クローバー畑で花粉を集める蜜蜂たち"
+      >
+    </div>
+    </div>
+    <div class="hero__body">
+      <p class="hero__eyebrow">福岡県八女市 / 里山養蜂</p>
+      <h1 class="hero__title">八女の自然が育んだ、<br><em>純粋</em>なはちみつ。</h1>
+      <p class="hero__lead">
+        非加熱・無添加。巣箱の管理から瓶詰めまで、
+        八女の里山でひとつひとつ丁寧に仕上げています。
+      </p>
+      <ul class="hero__benefits">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+          商品メニューは一年中いつでも見られる
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18l-1.5 10.5a2 2 0 0 1-2 1.5H6.5a2 2 0 0 1-2-1.5L3 6z"/><path d="M8 6V5a4 4 0 0 1 8 0v1"/></svg>
+          ご注文は季節を問わず年中いつでもOK
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v1M18.4 6.6l-.7.7M21 13h-1M4 13H3M6.3 7.3l-.7-.7"/><path d="M12 8a5 5 0 0 1 5 5c0 3-1.5 4-1.5 5.5H8.5C8.5 17 7 16 7 13a5 5 0 0 1 5-5z"/><path d="M9.5 21h5"/></svg>
+          採蜜シーズンには特別なお知らせも届く
+        </li>
+      </ul>
+      <div class="cta-wrap">
+        <a class="btn btn-block btn-line" href="https://lin.ee/xpfALeN" target="_blank" rel="noopener">
+          公式LINEに登録する
+        </a>
+        <p class="cta-note">登録は無料です。まずはお気軽にどうぞ。</p>
+        <a class="link-secondary" href="#products">はちみつを見にいく ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       2. 悩み・共感セクション(画像なし・テキストに集中させる)
+  ============================================================ -->
+  <section aria-label="お悩み・共感"><svg class="stamp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="bottom:14px;right:10px;width:34px;height:34px;"><path d="M12 2 20.5 7v10L12 22 3.5 17V7z"/><path d="M12 2v20M3.5 7l8.5 5 8.5-5M3.5 17l8.5-5 8.5 5"/></svg><svg class="stamp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="bottom:14px;left:8px;width:28px;height:28px;"><path d="M12 21V10M12 10C12 6 9 4 5 4c0 4 3 6 7 6zM12 13c0-3.5 2.5-5.5 6-5.5-.3 3.7-2.7 5.5-6 5.5z"/></svg>
+    <div class="container">
+      <p class="section-label">こんなお悩みありませんか?</p>
+      <h2 class="section-title">「はちみつ」選び、実はちょっと不安。</h2>
+      <ul class="empathy-list">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg>
+          スーパーの蜂蜜は、加糖や加熱がされていて本来の風味かどうか分からない
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg>
+          誰が、どこで作っているのか見えないと、正直ちょっと不安
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg>
+          安いものは美味しいけれど、少し味気なさを感じる
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg>
+          毎日の朝食に、ちょっと贅沢なひとさじを取り入れたい
+        </li>
+      </ul>
+      <p class="empathy-bridge">
+        <svg class="doodle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><ellipse cx="7" cy="11" rx="3" ry="2" transform="rotate(-25 7 11)"/><ellipse cx="17" cy="11" rx="3" ry="2" transform="rotate(25 17 11)"/><circle cx="12" cy="6.5" r="2"/><path d="M10.3 5c-.8-1.4-2.4-1.9-3.8-1.2M13.7 5c.8-1.4 2.4-1.9 3.8-1.2"/><ellipse cx="12" cy="14.5" rx="5" ry="6.5"/><path d="M7.3 11.5h9.4M7.3 14.2h9.4M7.3 16.9h9.4"/></svg>
+        その不安、八女の里山育ちの一瓶が解決します。
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       3. 理想の未来
+  ============================================================ -->
+  <section class="bg-alt" aria-label="理想の未来"><svg class="stamp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="bottom:14px;right:10px;width:30px;height:30px;"><rect x="7" y="9" width="10" height="12" rx="2"/><rect x="8.5" y="4" width="7" height="5" rx="1"/><path d="M7 13h10"/></svg><svg class="stamp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="bottom:14px;left:10px;width:28px;height:28px;"><circle cx="12" cy="12" r="2.2"/><ellipse cx="12" cy="6.5" rx="2.3" ry="3.2"/><ellipse cx="12" cy="17.5" rx="2.3" ry="3.2"/><ellipse cx="6.5" cy="12" rx="3.2" ry="2.3"/><ellipse cx="17.5" cy="12" rx="3.2" ry="2.3"/></svg>
+    <div class="container">
+      <p class="section-label">はちみつのある暮らし</p>
+      <h2 class="section-title">はじめの一滴から、朝が変わる。</h2>
+      <img
+        class="future__image"
+        src="images/lifestyle-yogurt.jpg"
+        width="1200" height="675"
+        loading="lazy"
+        alt="木のはちみつディッパーからヨーグルトにはちみつをかけている朝食シーン"
+      >
+      <div class="future__text">
+        <p>
+          ヨーグルトにひとさじ。トーストにひとたらし。紅茶にひとくち分。
+          八女の里山で採れたはちみつは、いつもの食卓にそっと寄り添い、
+          小さなご褒美の時間を作ってくれます。
+        </p>
+        <p>
+          非加熱・無添加だからこそ感じられる、花の香りと自然な甘さ。
+          一度味わうと、市販の蜂蜜には戻れないという声もいただいています。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       4. サービス内容(商品ラインナップ)
+       ・商品名や説明文、価格の目安はここを編集
+       ・詳しい価格表は「7. 料金」セクションにあります
+  ============================================================ -->
+  <section id="products" aria-label="商品ラインナップ"><svg class="stamp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="bottom:14px;right:8px;width:28px;height:28px;"><path d="M12 3c3 4.5 6 8 6 11.5A6 6 0 0 1 6 14.5C6 11 9 7.5 12 3z"/></svg><svg class="stamp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="bottom:14px;left:8px;width:32px;height:32px;"><path d="M12 2 20.5 7v10L12 22 3.5 17V7z"/><path d="M12 2v20M3.5 7l8.5 5 8.5-5M3.5 17l8.5-5 8.5 5"/></svg>
+    <div class="container">
+      <p class="section-label">サービス内容</p>
+      <h2 class="section-title">八女の一滴、3つの味わい</h2>
+      <p class="section-lead">
+        蜜源となる花によって、香りも味わいもまったく違います。
+        八女の里山で採れた、個性豊かな3種類をご用意しました。
+      </p>
+
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-card__photo">
+            <img class="product-card__image" src="images/flower-renge.jpg" width="800" height="533" loading="lazy" alt="ピンク色のれんげ(紫雲英)の花畑">
+            <svg class="product-card__bee" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><ellipse cx="7" cy="11" rx="3" ry="2" transform="rotate(-25 7 11)"/><ellipse cx="17" cy="11" rx="3" ry="2" transform="rotate(25 17 11)"/><circle cx="12" cy="6.5" r="2"/><path d="M10.3 5c-.8-1.4-2.4-1.9-3.8-1.2M13.7 5c.8-1.4 2.4-1.9 3.8-1.2"/><ellipse cx="12" cy="14.5" rx="5" ry="6.5"/><path d="M7.3 11.5h9.4M7.3 14.2h9.4M7.3 16.9h9.4"/></svg>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__tag">はじめての方に</span>
+            <h3 class="product-card__title">れんげ蜜</h3>
+            <p class="product-card__desc">クセが少なく、まろやかで優しい甘さ。毎日の一杯に馴染みます。</p>
+            <p class="product-card__price">¥1,080〜(140g)</p>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__photo">
+            <img class="product-card__image" src="images/flower-mikan.jpg" width="800" height="533" loading="lazy" alt="白いみかんの花(柑橘の花)のクローズアップ">
+            <svg class="product-card__bee" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><ellipse cx="7" cy="11" rx="3" ry="2" transform="rotate(-25 7 11)"/><ellipse cx="17" cy="11" rx="3" ry="2" transform="rotate(25 17 11)"/><circle cx="12" cy="6.5" r="2"/><path d="M10.3 5c-.8-1.4-2.4-1.9-3.8-1.2M13.7 5c.8-1.4 2.4-1.9 3.8-1.2"/><ellipse cx="12" cy="14.5" rx="5" ry="6.5"/><path d="M7.3 11.5h9.4M7.3 14.2h9.4M7.3 16.9h9.4"/></svg>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__tag">人気No.1</span>
+            <h3 class="product-card__title">みかん蜜</h3>
+            <p class="product-card__desc">爽やかな柑橘の香りが広がる、後味すっきりの味わい。</p>
+            <p class="product-card__price">¥1,080〜(140g)</p>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__photo">
+            <img class="product-card__image" src="images/flower-hyakka.jpg" width="800" height="533" loading="lazy" alt="八女の里山に咲く白い野の花">
+            <svg class="product-card__bee" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><ellipse cx="7" cy="11" rx="3" ry="2" transform="rotate(-25 7 11)"/><ellipse cx="17" cy="11" rx="3" ry="2" transform="rotate(25 17 11)"/><circle cx="12" cy="6.5" r="2"/><path d="M10.3 5c-.8-1.4-2.4-1.9-3.8-1.2M13.7 5c.8-1.4 2.4-1.9 3.8-1.2"/><ellipse cx="12" cy="14.5" rx="5" ry="6.5"/><path d="M7.3 11.5h9.4M7.3 14.2h9.4M7.3 16.9h9.4"/></svg>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__tag">通向け</span>
+            <h3 class="product-card__title">百花蜜</h3>
+            <p class="product-card__desc">里山に咲く様々な花から採れた、力強く複雑な味わい。</p>
+            <p class="product-card__price">¥1,080〜(140g)</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="product-overview">
+        <img src="images/product-sizes.jpg" width="1200" height="900" loading="lazy" alt="140g・350g・600gの3サイズのはちみつの瓶が並んでいる商品写真">
+        <p>サイズは140g・350g・600gの3種類。詳しい価格は「料金・お申し込み条件」でご確認いただけます。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5. 選ばれる理由(生産者の顔が見える安心感)
+  ============================================================ -->
+  <section class="bg-alt" aria-label="選ばれる理由"><svg class="stamp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="bottom:14px;right:10px;width:28px;height:28px;"><path d="M12 21V10M12 10C12 6 9 4 5 4c0 4 3 6 7 6zM12 13c0-3.5 2.5-5.5 6-5.5-.3 3.7-2.7 5.5-6 5.5z"/></svg><svg class="stamp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="bottom:14px;left:8px;width:30px;height:30px;"><circle cx="12" cy="12" r="2.2"/><ellipse cx="12" cy="6.5" rx="2.3" ry="3.2"/><ellipse cx="12" cy="17.5" rx="2.3" ry="3.2"/><ellipse cx="6.5" cy="12" rx="3.2" ry="2.3"/><ellipse cx="17.5" cy="12" rx="3.2" ry="2.3"/></svg>
+    <div class="container">
+      <p class="section-label">選ばれる理由</p>
+      <h2 class="section-title">
+        <svg class="doodle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><ellipse cx="7" cy="11" rx="3" ry="2" transform="rotate(-25 7 11)"/><ellipse cx="17" cy="11" rx="3" ry="2" transform="rotate(25 17 11)"/><circle cx="12" cy="6.5" r="2"/><path d="M10.3 5c-.8-1.4-2.4-1.9-3.8-1.2M13.7 5c.8-1.4 2.4-1.9 3.8-1.2"/><ellipse cx="12" cy="14.5" rx="5" ry="6.5"/><path d="M7.3 11.5h9.4M7.3 14.2h9.4M7.3 16.9h9.4"/></svg>
+        顔の見える、森川養蜂場から。
+      </h2>
+
+      <img
+        class="reasons-photo"
+        src="images/beekeeper.jpg"
+        width="1200" height="675"
+        loading="lazy"
+        alt="巣箱の前で巣枠を確認する八女の養蜂家"
+      >
+      <p class="reasons-photo-caption">巣箱の管理から瓶詰めまで、すべて自らの手で。</p>
+
+      <ul class="reason-list">
+        <li>
+          <span class="num">1</span>
+          <div>
+            <h3>非加熱・無添加</h3>
+            <p>加糖や加熱を一切行わず、蜂蜜本来の風味と栄養をそのままお届けします。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">2</span>
+          <div>
+            <h3>採蜜場所が明確な国産蜂蜜</h3>
+            <p>福岡県八女市の里山で採れたことが分かる、産地のはっきりした蜂蜜です。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">3</span>
+          <div>
+            <h3>顔の見える生産者</h3>
+            <p>巣箱の管理から採蜜、瓶詰めまで一貫して行い、責任を持ってお届けします。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">4</span>
+          <div>
+            <h3>少量生産・徹底した品質管理</h3>
+            <p>大量生産では出せない、季節と花の個性が生きた味わいにこだわっています。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 手持ち写真を活かした雰囲気バナー(装飾・箸休め)。大・小・小の3枚を重ねて配置 -->
+  <div class="mood-banner container">
+    <div class="photo-cluster">
+      <div class="photo-cluster__item photo-cluster__item--main">
+        <img src="images/bee-closeup.jpg" width="800" height="600" loading="lazy" alt="白いマーガレットの花に留まる蜜蜂のクローズアップ">
+      </div>
+      <div class="photo-cluster__item photo-cluster__item--small1">
+        <img src="images/honey-drip.jpg" width="1600" height="900" loading="lazy" alt="巣枠から金色のはちみつが滴り落ちる採蜜の様子">
+      </div>
+      <div class="photo-cluster__item photo-cluster__item--small2">
+        <img src="images/product-sizes.jpg" width="1200" height="900" loading="lazy" alt="140g・350g・600gの3サイズのはちみつの瓶">
+      </div>
+      <svg class="stamp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="bottom:10px;right:6%;width:26px;height:26px;"><rect x="7" y="9" width="10" height="12" rx="2"/><rect x="8.5" y="4" width="7" height="5" rx="1"/><path d="M7 13h10"/></svg>
+    </div>
+    <p class="mood-banner__caption">
+      <svg class="doodle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><ellipse cx="7" cy="11" rx="3" ry="2" transform="rotate(-25 7 11)"/><ellipse cx="17" cy="11" rx="3" ry="2" transform="rotate(25 17 11)"/><circle cx="12" cy="6.5" r="2"/><path d="M10.3 5c-.8-1.4-2.4-1.9-3.8-1.2M13.7 5c.8-1.4 2.4-1.9 3.8-1.2"/><ellipse cx="12" cy="14.5" rx="5" ry="6.5"/><path d="M7.3 11.5h9.4M7.3 14.2h9.4M7.3 16.9h9.4"/></svg>
+      八女の自然が、一滴一滴に息づいています。
+    </p>
+  </div>
+
+  <!-- ============================================================
+       6. 実績・お客様の声
+       ・実際のお客様の声に差し替えてご利用ください
+  ============================================================ -->
+  <section aria-label="お客様の声"><svg class="stamp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="bottom:14px;right:10px;width:30px;height:30px;"><path d="M12 2 20.5 7v10L12 22 3.5 17V7z"/><path d="M12 2v20M3.5 7l8.5 5 8.5-5M3.5 17l8.5-5 8.5 5"/></svg><svg class="stamp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="bottom:14px;left:8px;width:26px;height:26px;"><path d="M12 3c3 4.5 6 8 6 11.5A6 6 0 0 1 6 14.5C6 11 9 7.5 12 3z"/></svg>
+    <div class="container">
+      <p class="section-label">お客様の声</p>
+      <h2 class="section-title">召し上がった方からの声</h2>
+
+      <div class="voice-grid">
+        <div class="voice-card">
+          <p class="voice-card__stars" aria-label="評価5段階中5">★★★★★</p>
+          <p class="voice-card__text">「結晶化していたので驚きましたが、湯煎したら元通り。味も香りも濃厚で大満足です。」</p>
+          <p class="voice-card__meta">40代・女性(福岡県)</p>
+        </div>
+        <div class="voice-card">
+          <p class="voice-card__stars" aria-label="評価5段階中5">★★★★★</p>
+          <p class="voice-card__text">「みかん蜜の香りがとても爽やかで、紅茶に入れるのが毎朝の楽しみになりました。」</p>
+          <p class="voice-card__meta">30代・女性(東京都)</p>
+        </div>
+        <div class="voice-card">
+          <p class="voice-card__stars" aria-label="評価5段階中4">★★★★☆</p>
+          <p class="voice-card__text">「実家への贈り物に選びました。生産者の方が見える安心感があり、選んでよかったです。」</p>
+          <p class="voice-card__meta">50代・男性(大阪府)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 途中CTA -->
+  <div class="cta-wrap container">
+    <a class="btn btn-block btn-line" href="https://lin.ee/xpfALeN" target="_blank" rel="noopener">
+      公式LINEに登録する
+    </a>
+  </div>
+
+  <!-- ============================================================
+       7. 料金・申込条件(画像なし・表組みで正確に)
+       ・価格やサイズはここを編集
+  ============================================================ -->
+  <section class="bg-alt" aria-label="料金・申込条件"><svg class="stamp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="bottom:14px;right:10px;width:28px;height:28px;"><circle cx="12" cy="12" r="2.2"/><ellipse cx="12" cy="6.5" rx="2.3" ry="3.2"/><ellipse cx="12" cy="17.5" rx="2.3" ry="3.2"/><ellipse cx="6.5" cy="12" rx="3.2" ry="2.3"/><ellipse cx="17.5" cy="12" rx="3.2" ry="2.3"/></svg>
+    <div class="container">
+      <p class="section-label">料金・お申し込み条件</p>
+      <h2 class="section-title">分かりやすい、シンプルな料金設定</h2>
+
+      <table class="price-table">
+        <caption class="section-lead" style="text-align:left;">れんげ蜜・みかん蜜・百花蜜、全種共通の価格です(税込)</caption>
+        <thead>
+          <tr>
+            <th>サイズ</th>
+            <th>内容量</th>
+            <th>価格(税込)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="name">お試しサイズ</td>
+            <td>140g</td>
+            <td>¥1,080</td>
+          </tr>
+          <tr>
+            <td class="name">定番サイズ<span class="badge">人気No.1</span></td>
+            <td>350g</td>
+            <td>¥2,480</td>
+          </tr>
+          <tr>
+            <td class="name">大容量サイズ</td>
+            <td>600g</td>
+            <td>¥3,980</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <ul class="condition-list">
+        <li><strong>送料</strong>全国一律¥800/¥5,000以上のご注文で送料無料</li>
+        <li><strong>発送</strong>ご注文確定から3〜5営業日以内に発送(常温便)</li>
+        <li><strong>お支払い</strong>クレジットカード・銀行振込に対応(詳細はLINEにてご案内)</li>
+        <li><strong>ご注文方法</strong>LINE公式アカウントの友だち追加後、トーク画面よりご注文ください</li>
+      </ul>
+
+      <div class="cta-wrap">
+        <a class="btn btn-block btn-line" href="https://lin.ee/xpfALeN" target="_blank" rel="noopener">
+          公式LINEに登録する
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       8. FAQ(不安の解消)
+       ・質問・回答はここを編集
+  ============================================================ -->
+  <section aria-label="よくあるご質問"><svg class="stamp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="bottom:14px;right:10px;width:28px;height:28px;"><path d="M12 21V10M12 10C12 6 9 4 5 4c0 4 3 6 7 6zM12 13c0-3.5 2.5-5.5 6-5.5-.3 3.7-2.7 5.5-6 5.5z"/></svg>
+    <div class="container">
+      <p class="section-label">FAQ</p>
+      <h2 class="section-title">よくあるご質問</h2>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>はちみつが白く固まってしまいました。品質に問題がありますか?</summary>
+          <div class="faq-answer">
+            <img class="faq-image" src="images/faq-crystallize.jpg" width="900" height="675" loading="lazy" alt="左:結晶化して白く固まったはちみつ、右:湯煎で元に戻り透明な黄金色になったはちみつ">
+            <div class="faq-image-caption"><span>結晶化した状態</span><span>湯煎で元通り</span></div>
+            品質にはまったく問題ありません。結晶化は純粋な蜂蜜だからこそ起こる自然な現象です。
+            40〜50℃程度のぬるま湯で瓶ごと湯煎していただくと、風味はそのままに元の液状に戻ります。
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>賞味期限はどのくらいですか?</summary>
+          <div class="faq-answer">
+            未開封で製造日から2年を目安としています。開封後は蓋をしっかり閉め、3ヶ月程度を目安に
+            お早めにお召し上がりください。
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>保存方法を教えてください</summary>
+          <div class="faq-answer">
+            直射日光を避け、常温の涼しい場所で保存してください。冷蔵庫での保存は結晶化を早める
+            ことがありますので、常温保存をおすすめしています。
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>注文してからどのくらいで届きますか?</summary>
+          <div class="faq-answer">
+            LINEでのご注文確定後、3〜5営業日以内に発送いたします。配送状況はLINEのトークにて
+            随時ご案内します。
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>れんげ・みかん・百花、どれを選べばいいですか?</summary>
+          <div class="faq-answer">
+            はじめての方にはクセが少なく食べやすい「れんげ蜜」がおすすめです。爽やかさがお好きな方は
+            「みかん蜜」、しっかりした味わいがお好きな方は「百花蜜」をお選びください。3種類の食べ比べ
+            についてもLINEでお気軽にご相談ください。
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>子どもに与えても大丈夫ですか?</summary>
+          <div class="faq-answer">
+            <strong class="warn">1歳未満の乳児には、はちみつを与えないでください。</strong>
+            乳児ボツリヌス症予防のため、1歳未満のお子様への使用は避けてください。
+            1歳以上のお子様や大人の方は、通常どおり安心してお召し上がりいただけます。
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       9. クロージングCTA(最後の後押し)
+  ============================================================ -->
+  <section class="final-cta" aria-label="お申し込み"><svg class="stamp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="bottom:14px;right:10px;width:30px;height:30px;"><path d="M12 2 20.5 7v10L12 22 3.5 17V7z"/><path d="M12 2v20M3.5 7l8.5 5 8.5-5M3.5 17l8.5-5 8.5 5"/></svg><svg class="stamp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="bottom:14px;left:8px;width:28px;height:28px;"><rect x="7" y="9" width="10" height="12" rx="2"/><rect x="8.5" y="4" width="7" height="5" rx="1"/><path d="M7 13h10"/></svg>
+    <div class="container">
+      <img
+        class="final-cta__image"
+        src="images/cta-lineup.jpg"
+        width="1600" height="1200"
+        loading="lazy"
+        alt="木のテーブルに並んだ複数のはちみつの瓶と、ドライフラワーの飾り"
+      >
+      <h2 class="final-cta__title">
+        <svg class="doodle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><ellipse cx="7" cy="11" rx="3" ry="2" transform="rotate(-25 7 11)"/><ellipse cx="17" cy="11" rx="3" ry="2" transform="rotate(25 17 11)"/><circle cx="12" cy="6.5" r="2"/><path d="M10.3 5c-.8-1.4-2.4-1.9-3.8-1.2M13.7 5c.8-1.4 2.4-1.9 3.8-1.2"/><ellipse cx="12" cy="14.5" rx="5" ry="6.5"/><path d="M7.3 11.5h9.4M7.3 14.2h9.4M7.3 16.9h9.4"/></svg>
+        八女の一滴を、あなたの食卓へ。
+      </h2>
+      <p class="final-cta__lead">大切な方への贈り物にもおすすめです。</p>
+      <p class="final-cta__lead">公式LINEに登録しておくと、商品メニューの閲覧・ご注文が年中いつでもLINEでできます。さらに採蜜シーズンには特別なお知らせも届きます。</p>
+      <div class="cta-wrap">
+        <a class="btn btn-block btn-line" href="https://lin.ee/xpfALeN" target="_blank" rel="noopener">
+          今すぐ公式LINEに登録する
+        </a>
+        <p class="cta-note">登録は無料です。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     フッター
+     ・特定商取引法に基づく表記のリンク先は必ず設定してください
+============================================================ -->
+<footer class="site-footer"><svg class="stamp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="bottom:8px;left:50%;transform:translateX(-50%);width:24px;height:24px;"><circle cx="12" cy="12" r="2.2"/><ellipse cx="12" cy="6.5" rx="2.3" ry="3.2"/><ellipse cx="12" cy="17.5" rx="2.3" ry="3.2"/><ellipse cx="6.5" cy="12" rx="3.2" ry="2.3"/><ellipse cx="17.5" cy="12" rx="3.2" ry="2.3"/></svg>
+  <p>森川養蜂場 / 福岡県八女市</p>
+  <p><a href="#">特定商取引法に基づく表記</a></p>
+  <p>&copy; 2026 森川養蜂場</p>
+</footer>
+
+<!-- ============================================================
+     下部固定CTAバー(スマホで常に申込ボタンを表示)
+============================================================ -->
+<div class="sticky-cta">
+  <a class="btn btn-block btn-line" href="https://lin.ee/xpfALeN" target="_blank" rel="noopener">
+    公式LINEに登録する
+  </a>
+</div>
+
+</body>
+</html>
